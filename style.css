@@ -1,0 +1,129 @@
+:root {
+  color-scheme: light dark;
+  --background: #fff;
+  --text: #1d1d1f;
+  --secondary: #62626a;
+  --line: #e3e3e8;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #161618;
+    --text: #ececef;
+    --secondary: #a3a3ab;
+    --line: #343438;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0 auto;
+  max-width: 41rem;
+  padding: 1.5rem 1.5rem 3rem;
+  background: var(--background);
+  color: var(--text);
+  font: 1.125rem/1.6 Charter, "Bitstream Charter", Georgia, serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+header,
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem 1.5rem;
+  font: .9375rem/1.5 -apple-system, system-ui, sans-serif;
+}
+
+header {
+  margin-bottom: 4rem;
+}
+
+footer {
+  margin-top: 4rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--line);
+  color: var(--secondary);
+}
+
+nav {
+  display: flex;
+  gap: 1.25rem;
+}
+
+header a,
+footer a {
+  color: inherit;
+  text-decoration: none;
+}
+
+header a:hover,
+footer a:hover,
+nav [aria-current] {
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: .625rem;
+  font-weight: 600;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: 2.5rem;
+  letter-spacing: -.015em;
+}
+
+h2 {
+  margin: 2.75rem 0 .75rem;
+  font-size: 1.5rem;
+}
+
+h3 {
+  margin: 1.75rem 0 .25rem;
+  font-size: 1.125rem;
+}
+
+p,
+ul,
+ol {
+  margin: 0 0 1rem;
+}
+
+ul,
+ol {
+  padding-left: 1.5rem;
+}
+
+li {
+  margin-bottom: .375rem;
+}
+
+main a {
+  color: inherit;
+  text-underline-offset: .2em;
+  overflow-wrap: anywhere;
+}
+
+.lead {
+  font-size: 1.3125rem;
+  line-height: 1.5;
+}
+
+.note {
+  color: var(--secondary);
+}
