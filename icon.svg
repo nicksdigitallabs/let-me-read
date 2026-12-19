@@ -1,15 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
   <style>
-    .page { fill: #fff; stroke: #d9d9de; }
-    .line { fill: #1d1d1f; }
+    .page { fill: #faf5ea; stroke: #e5dcc8; }
+    .lines { stroke: #2b231b; }
+    .marker { fill: #cb7f62; stroke: #cb7f62; }
     @media (prefers-color-scheme: dark) {
-      .page { fill: #2a2a2d; stroke: #48484c; }
-      .line { fill: #f5f5f7; }
+      .page { fill: #231e19; stroke: #4a4036; }
+      .lines { stroke: #f0e6d6; }
+      .marker { fill: #b8704f; stroke: #b8704f; }
     }
   </style>
-  <rect class="page" x=".5" y=".5" width="63" height="63" rx="14.5"/>
-  <rect class="line" x="15" y="18" width="34" height="3.6" rx="1.8"/>
-  <rect class="line" x="15" y="26.2" width="34" height="3.6" rx="1.8"/>
-  <rect class="line" x="15" y="34.4" width="34" height="3.6" rx="1.8"/>
-  <rect class="line" x="15" y="42.6" width="22" height="3.6" rx="1.8"/>
+  <rect class="page" x="8" y="8" width="1008" height="1008" rx="232" stroke-width="16"/>
+  <path class="lines" d="M237 287H786M237 437H610M237 587H706M237 737H566" fill="none" stroke-width="70" stroke-linecap="round"/>
+  <path class="marker" d="M739 437L810 395V479Z" stroke-width="24" stroke-linejoin="round"/>
 </svg>
