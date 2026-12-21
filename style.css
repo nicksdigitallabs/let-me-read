@@ -127,3 +127,33 @@ main a {
 .note {
   color: var(--secondary);
 }
+
+.badge {
+  margin: 1.5rem 0 0;
+}
+
+.badge a,
+.badge img {
+  display: block;
+  width: fit-content;
+}
+
+.features {
+  margin: 2.75rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.features li {
+  margin-bottom: .875rem;
+}
+
+.closing {
+  margin-top: 3rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.closing .badge {
+  margin: 0 0 1.5rem;
+}
